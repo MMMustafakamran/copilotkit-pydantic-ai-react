@@ -1,0 +1,12 @@
+[project]
+name = "my-agent"
+version = "0.1.0"
+requires-python = ">=3.12"
+# Doc (quickstart): uv add 'pydantic-ai-slim[ag-ui,openai]>=2,<3' 'starlette>=0.46.2' uvicorn
+dependencies = [
+    "pydantic-ai-slim[ag-ui,openai]>=2,<3",
+    "starlette>=0.46.2",
+    "uvicorn",
+    # ADDED: the Code-tab agent (src/agents/agent.py) does `from dotenv import load_dotenv`; no page installs it.
+    "python-dotenv",
+]

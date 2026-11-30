@@ -1,0 +1,871 @@
+{
+ "framework": "Pydantic AI",
+ "ui": "react",
+ "repo": "copilotkit-pydantic-ai-react",
+ "docBase": "https://docs.copilotkit.ai/pydantic-ai/",
+ "versions": {
+  "@copilotkit/react-core": "1.90.0",
+  "@copilotkit/runtime": "1.90.0",
+  "@ag-ui/client": "1.0.2",
+  "next": "16.4.5",
+  "react": "19.3.0",
+  "pydantic-ai-slim": "2.77.0",
+  "starlette": "1.10.0"
+ },
+ "testedContext": {
+  "os": "Microsoft Windows 11 Pro",
+  "packageManager": "npm 11 (Node 26.7.0)"
+ },
+ "pages": [
+  {
+   "id": "quickstart",
+   "label": "JS (React)",
+   "kind": "quickstart",
+   "group": null,
+   "child": false,
+   "docPath": "quickstart",
+   "reachable": "sidebar",
+   "status": "✅",
+   "probed": false,
+   "findings": [],
+   "links": [
+    {
+     "clip": "PYD-react-01-Quickstart",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "prebuilt-chat",
+   "label": "CopilotChat",
+   "kind": "guide",
+   "group": "Prebuilt Components",
+   "child": false,
+   "docPath": "prebuilt-components/chat",
+   "reachable": "sidebar",
+   "status": "✅",
+   "probed": false,
+   "findings": [],
+   "links": [
+    {
+     "clip": "PYD-react-02-PrebuiltChat",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "prebuilt-sidebar",
+   "label": "CopilotSidebar",
+   "kind": "guide",
+   "group": "Prebuilt Components",
+   "child": false,
+   "docPath": "prebuilt-components/sidebar",
+   "reachable": "sidebar",
+   "status": "✅",
+   "probed": false,
+   "findings": [],
+   "links": [
+    {
+     "clip": "PYD-react-03-PrebuiltSidebar",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "prebuilt-popup",
+   "label": "CopilotPopup",
+   "kind": "guide",
+   "group": "Prebuilt Components",
+   "child": false,
+   "docPath": "prebuilt-components/popup",
+   "reachable": "sidebar",
+   "status": "✅",
+   "probed": false,
+   "findings": [],
+   "links": [
+    {
+     "clip": "PYD-react-04-PrebuiltPopup",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "chat-controls",
+   "label": "Open, close, and feedback",
+   "kind": "guide",
+   "group": "Prebuilt Components",
+   "child": false,
+   "docPath": "prebuilt-components/chat-controls",
+   "reachable": "sidebar",
+   "status": "✅",
+   "probed": false,
+   "findings": [],
+   "links": [
+    {
+     "clip": "PYD-react-05-ChatControls",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "programmatic-control",
+   "label": "Programmatic Control",
+   "kind": "guide",
+   "group": "Prebuilt Components",
+   "child": false,
+   "docPath": "programmatic-control",
+   "reachable": "in-content",
+   "status": "✅",
+   "probed": false,
+   "findings": [],
+   "notes": [
+    "Note: linked from Headless UI and Shared State."
+   ],
+   "links": [
+    {
+     "clip": "PYD-react-06-ProgrammaticControl",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "css",
+   "label": "CSS Customization",
+   "kind": "guide",
+   "group": "Custom Look and Feel",
+   "child": false,
+   "docPath": "custom-look-and-feel/css",
+   "reachable": "sidebar",
+   "status": "✅",
+   "probed": false,
+   "findings": [],
+   "links": [
+    {
+     "clip": "PYD-react-07-CSS",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "slots",
+   "label": "Slots (Subcomponents)",
+   "kind": "guide",
+   "group": "Custom Look and Feel",
+   "child": false,
+   "docPath": "custom-look-and-feel/slots",
+   "reachable": "sidebar",
+   "status": "✅",
+   "probed": false,
+   "findings": [],
+   "links": [
+    {
+     "clip": "PYD-react-08-Slots",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "markdown",
+   "label": "Markdown Rendering",
+   "kind": "guide",
+   "group": "Custom Look and Feel",
+   "child": false,
+   "docPath": "custom-look-and-feel/markdown",
+   "reachable": "sidebar",
+   "status": "✅",
+   "probed": false,
+   "findings": [],
+   "links": [
+    {
+     "clip": "PYD-react-09-Markdown",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "headless-ui",
+   "label": "Headless UI",
+   "kind": "guide",
+   "group": "Custom Look and Feel",
+   "child": false,
+   "docPath": "custom-look-and-feel/headless-ui",
+   "reachable": "sidebar",
+   "status": "✅",
+   "probed": false,
+   "findings": [],
+   "links": [
+    {
+     "clip": "PYD-react-10-HeadlessUI",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "reasoning-messages",
+   "label": "Reasoning Messages",
+   "kind": "guide",
+   "group": "Custom Look and Feel",
+   "child": false,
+   "docPath": "custom-look-and-feel/reasoning-messages",
+   "reachable": "sidebar",
+   "status": "✅",
+   "probed": false,
+   "findings": [],
+   "links": [
+    {
+     "clip": "PYD-react-11-ReasoningMessages",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "reasoning",
+   "label": "Reasoning",
+   "kind": "guide",
+   "group": "Chat",
+   "child": false,
+   "docPath": "generative-ui/reasoning",
+   "reachable": "sidebar",
+   "status": "✅",
+   "probed": false,
+   "findings": [],
+   "links": [
+    {
+     "clip": "PYD-react-12-Reasoning",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "multimodal",
+   "label": "Multimodal Attachments",
+   "kind": "guide",
+   "group": "Chat",
+   "child": false,
+   "docPath": "multimodal-attachments",
+   "reachable": "sidebar",
+   "status": "✅",
+   "probed": false,
+   "findings": [],
+   "links": [
+    {
+     "clip": "PYD-react-13-Multimodal",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "voice",
+   "label": "Voice",
+   "kind": "guide",
+   "group": "Chat",
+   "child": false,
+   "docPath": "voice",
+   "reachable": "sidebar",
+   "status": "✅",
+   "probed": false,
+   "findings": [],
+   "notes": [
+    "Note: the mic button only appears with a transcription key."
+   ],
+   "links": [
+    {
+     "clip": "PYD-react-14-Voice",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "prebuilt-components-copilot-threads-drawer",
+   "label": "Threads Drawer",
+   "kind": "guide",
+   "group": "Threads",
+   "child": false,
+   "docPath": "prebuilt-components/copilot-threads-drawer",
+   "reachable": "sidebar",
+   "status": "✅",
+   "probed": false,
+   "findings": [],
+   "notes": [
+    "Note: needs CopilotKit Intelligence; the provider names no agent, the quickstart registers only my_agent."
+   ],
+   "links": [
+    {
+     "clip": "PYD-react-15-ThreadsDrawer",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "headless-threads",
+   "label": "Headless Threads",
+   "kind": "guide",
+   "group": "Threads",
+   "child": false,
+   "docPath": "headless-threads",
+   "reachable": "sidebar",
+   "status": "✅",
+   "probed": false,
+   "findings": [],
+   "notes": [
+    "Note: needs CopilotKit Intelligence."
+   ],
+   "links": [
+    {
+     "clip": "PYD-react-16-HeadlessThreads",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "frontend-tools",
+   "label": "Frontend Tools",
+   "kind": "guide",
+   "group": "Basics",
+   "child": false,
+   "docPath": "frontend-tools",
+   "reachable": "sidebar",
+   "status": "✅",
+   "probed": false,
+   "findings": [],
+   "links": [
+    {
+     "clip": "PYD-react-17-FrontendTools",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "multi-agent-flows",
+   "label": "Multi-Agent Flows",
+   "kind": "guide",
+   "group": "Agent Capabilities",
+   "child": false,
+   "docPath": "multi-agent-flows",
+   "reachable": "sidebar",
+   "status": "✅",
+   "probed": false,
+   "findings": [],
+   "links": [
+    {
+     "clip": "PYD-react-18-MultiAgentFlows",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "tool-rendering",
+   "label": "Tool Call Rendering",
+   "kind": "guide",
+   "group": "Controlled",
+   "child": true,
+   "docPath": "generative-ui/tool-rendering",
+   "reachable": "sidebar",
+   "status": "✅",
+   "probed": false,
+   "findings": [],
+   "notes": [
+    "Note: the agent imports a tools package the page only partly shows."
+   ],
+   "links": [
+    {
+     "clip": "PYD-react-19-ToolRendering",
+     "loom": null
+    },
+    {
+     "clip": "PYD-react-20-ToolRenderingDefault",
+     "loom": null
+    },
+    {
+     "clip": "PYD-react-21-ToolRenderingCustom",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "components",
+   "label": "Components and surfaces",
+   "kind": "guide",
+   "group": "Declarative",
+   "child": false,
+   "docPath": "generative-ui/components",
+   "reachable": "sidebar",
+   "status": "❌",
+   "probed": false,
+   "findings": [
+    1
+   ],
+   "notes": [
+    "Issue: no Pydantic AI agent given, only a TypeScript BuiltInAgent; nothing renders."
+   ],
+   "links": []
+  },
+  {
+   "id": "mcp-apps",
+   "label": "MCP Apps",
+   "kind": "guide",
+   "group": "Open-ended",
+   "child": false,
+   "docPath": "generative-ui/mcp-apps",
+   "reachable": "sidebar",
+   "status": "✅",
+   "probed": false,
+   "findings": [],
+   "links": [
+    {
+     "clip": "PYD-react-23-McpApps",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "json-render",
+   "label": "JSON Render",
+   "kind": "guide",
+   "group": "A2UI",
+   "child": false,
+   "docPath": "generative-ui/json-render",
+   "reachable": "sidebar",
+   "status": "✅",
+   "probed": false,
+   "findings": [],
+   "links": [
+    {
+     "clip": "PYD-react-24-JsonRender",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "hashbrown",
+   "label": "Hashbrown",
+   "kind": "guide",
+   "group": "A2UI",
+   "child": false,
+   "docPath": "generative-ui/hashbrown",
+   "reachable": "sidebar",
+   "status": "✅",
+   "probed": false,
+   "findings": [],
+   "links": [
+    {
+     "clip": "PYD-react-25-Hashbrown",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "open-generative-ui",
+   "label": "Open Generative UI",
+   "kind": "guide",
+   "group": "Open-ended",
+   "child": false,
+   "docPath": "generative-ui/open-generative-ui",
+   "reachable": "sidebar",
+   "status": "✅",
+   "probed": false,
+   "findings": [],
+   "links": [
+    {
+     "clip": "PYD-react-26-OpenGenerativeUI",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "a2ui",
+   "label": "A2UI",
+   "kind": "guide",
+   "group": "A2UI",
+   "child": false,
+   "docPath": "generative-ui/a2ui",
+   "reachable": "sidebar",
+   "status": "❌",
+   "probed": false,
+   "findings": [
+    2
+   ],
+   "notes": [
+    "Issue: the A2UI tool step is LangGraph-only; the Pydantic agent imports modules never shown."
+   ],
+   "links": []
+  },
+  {
+   "id": "a2ui-dynamic",
+   "label": "Dynamic Schema A2UI",
+   "kind": "guide",
+   "group": "A2UI",
+   "child": false,
+   "docPath": "generative-ui/a2ui/dynamic-schema",
+   "reachable": "sidebar",
+   "status": "❌",
+   "probed": false,
+   "findings": [
+    2
+   ],
+   "notes": [
+    "Issue: generated surfaces fail A2UI validation (required props missing); helper modules never shown."
+   ],
+   "links": []
+  },
+  {
+   "id": "a2ui-fixed",
+   "label": "Fixed Schema A2UI",
+   "kind": "guide",
+   "group": "A2UI",
+   "child": false,
+   "docPath": "generative-ui/a2ui/fixed-schema",
+   "reachable": "sidebar",
+   "status": "✅",
+   "probed": false,
+   "findings": [],
+   "notes": [
+    "Note: booked_schema.json is loaded but never given."
+   ],
+   "links": [
+    {
+     "clip": "PYD-react-29-A2UIFixedSchema",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "components-catalogs",
+   "label": "Catalogs",
+   "kind": "guide",
+   "group": "Declarative",
+   "child": false,
+   "docPath": "generative-ui/components/catalogs",
+   "reachable": "sidebar",
+   "status": "❌",
+   "probed": false,
+   "findings": [
+    1
+   ],
+   "notes": [
+    "Issue: depends on the Components setup, which has no Pydantic AI agent."
+   ],
+   "links": []
+  },
+  {
+   "id": "components-surfaces",
+   "label": "Surfaces",
+   "kind": "guide",
+   "group": "Declarative",
+   "child": false,
+   "docPath": "generative-ui/components/surfaces",
+   "reachable": "sidebar",
+   "status": "❌",
+   "probed": false,
+   "findings": [
+    1
+   ],
+   "notes": [
+    "Issue: depends on the Components setup, which has no Pydantic AI agent."
+   ],
+   "links": []
+  },
+  {
+   "id": "components-theming",
+   "label": "Theming",
+   "kind": "guide",
+   "group": "Declarative",
+   "child": false,
+   "docPath": "generative-ui/components/theming",
+   "reachable": "sidebar",
+   "status": "❌",
+   "probed": false,
+   "findings": [
+    1
+   ],
+   "notes": [
+    "Issue: depends on the Components setup, which has no Pydantic AI agent."
+   ],
+   "links": []
+  },
+  {
+   "id": "components-transports",
+   "label": "Transports",
+   "kind": "guide",
+   "group": "Declarative",
+   "child": false,
+   "docPath": "generative-ui/components/transports",
+   "reachable": "sidebar",
+   "status": "❌",
+   "probed": false,
+   "findings": [
+    1
+   ],
+   "notes": [
+    "Issue: depends on the Components setup, which has no Pydantic AI agent."
+   ],
+   "links": []
+  },
+  {
+   "id": "components-state-actions",
+   "label": "State and actions",
+   "kind": "guide",
+   "group": "Declarative",
+   "child": false,
+   "docPath": "generative-ui/components/state-and-actions",
+   "reachable": "sidebar",
+   "status": "❌",
+   "probed": false,
+   "findings": [
+    1
+   ],
+   "notes": [
+    "Issue: depends on the Components setup, which has no Pydantic AI agent."
+   ],
+   "links": []
+  },
+  {
+   "id": "components-markdown-mode",
+   "label": "Markdown mode",
+   "kind": "guide",
+   "group": "Declarative",
+   "child": false,
+   "docPath": "generative-ui/components/markdown-mode",
+   "reachable": "sidebar",
+   "status": "❌",
+   "probed": false,
+   "findings": [
+    1
+   ],
+   "notes": [
+    "Issue: depends on the Components setup, which has no Pydantic AI agent."
+   ],
+   "links": []
+  },
+  {
+   "id": "tool-based",
+   "label": "Components as Tools",
+   "kind": "guide",
+   "group": "Controlled",
+   "child": true,
+   "docPath": "generative-ui/tool-based",
+   "reachable": "sidebar",
+   "status": "✅",
+   "probed": false,
+   "findings": [],
+   "links": [
+    {
+     "clip": "PYD-react-36-ComponentsAsTools",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "components-standard-catalog",
+   "label": "Standard catalog",
+   "kind": "guide",
+   "group": "Declarative",
+   "child": false,
+   "docPath": "generative-ui/components/standard-catalog",
+   "reachable": "sidebar",
+   "status": "❌",
+   "probed": false,
+   "findings": [
+    1
+   ],
+   "notes": [
+    "Issue: depends on the Components setup, which has no Pydantic AI agent."
+   ],
+   "links": []
+  },
+  {
+   "id": "components-from-a2ui",
+   "label": "Adopt from A2UI",
+   "kind": "guide",
+   "group": "Declarative",
+   "child": false,
+   "docPath": "generative-ui/components/from-a2ui",
+   "reachable": "sidebar",
+   "status": "❌",
+   "probed": false,
+   "findings": [
+    1
+   ],
+   "notes": [
+    "Issue: depends on the Components setup, which has no Pydantic AI agent."
+   ],
+   "links": []
+  },
+  {
+   "id": "shared-state",
+   "label": "Shared State",
+   "kind": "guide",
+   "group": "Shared State",
+   "child": false,
+   "docPath": "shared-state",
+   "reachable": "sidebar",
+   "status": "✅",
+   "probed": false,
+   "findings": [],
+   "links": [
+    {
+     "clip": "PYD-react-39-SharedState",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "rendering-in-app",
+   "label": "Render agent state in your app",
+   "kind": "guide",
+   "group": "Shared State",
+   "child": false,
+   "docPath": "shared-state/rendering-in-app",
+   "reachable": "sidebar",
+   "status": "❌",
+   "probed": false,
+   "findings": [
+    3
+   ],
+   "notes": [
+    "Issue: the page gives no agent with state; the canvas never shows the task."
+   ],
+   "links": []
+  },
+  {
+   "id": "agent-readonly",
+   "label": "Agent Read-Only Context",
+   "kind": "guide",
+   "group": "Shared State",
+   "child": false,
+   "docPath": "shared-state/agent-readonly",
+   "reachable": "sidebar",
+   "status": "❌",
+   "probed": false,
+   "findings": [
+    4
+   ],
+   "notes": [
+    "Issue: the agent only reads a colleagues entry the page never shares; it can't answer the name."
+   ],
+   "links": []
+  },
+  {
+   "id": "human-in-the-loop",
+   "label": "HITL Overview",
+   "kind": "guide",
+   "group": "Human-in-the-loop",
+   "child": false,
+   "docPath": "human-in-the-loop",
+   "reachable": "sidebar",
+   "status": "✅",
+   "probed": false,
+   "findings": [],
+   "links": [
+    {
+     "clip": "PYD-react-42-HumanInTheLoop",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "use-interrupt",
+   "label": "Pausing the Agent for Input",
+   "kind": "guide",
+   "group": "Human-in-the-loop",
+   "child": true,
+   "docPath": "human-in-the-loop/useInterrupt",
+   "reachable": "sidebar",
+   "status": "✅",
+   "probed": false,
+   "findings": [],
+   "links": [
+    {
+     "clip": "PYD-react-43-UseInterrupt",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "headless-interrupts",
+   "label": "Headless Interrupts",
+   "kind": "guide",
+   "group": "Human-in-the-loop",
+   "child": true,
+   "docPath": "human-in-the-loop/headless",
+   "reachable": "sidebar",
+   "status": "❌",
+   "probed": false,
+   "findings": [
+    5
+   ],
+   "notes": [
+    "Issue: the page has no code: its only snippet is missing from the page."
+   ],
+   "links": []
+  },
+  {
+   "id": "governed-actions",
+   "label": "Governed Action Approval UI",
+   "kind": "guide",
+   "group": "Human-in-the-loop",
+   "child": true,
+   "docPath": "human-in-the-loop/governed-actions",
+   "reachable": "sidebar",
+   "status": "❌",
+   "probed": false,
+   "findings": [
+    6
+   ],
+   "notes": [
+    "Issue: the only agent shown is LangGraph Python; no Pydantic AI code."
+   ],
+   "links": []
+  },
+  {
+   "id": "webmcp",
+   "label": "WebMCP",
+   "kind": "guide",
+   "group": "Interactivity",
+   "child": false,
+   "docPath": "webmcp",
+   "reachable": "sidebar",
+   "status": "✅",
+   "probed": false,
+   "findings": [],
+   "links": [
+    {
+     "clip": "PYD-react-45-WebMCP",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "subagents",
+   "label": "Sub-agents",
+   "kind": "guide",
+   "group": "Agent Capabilities",
+   "child": false,
+   "docPath": "multi-agent/subagents",
+   "reachable": "sidebar",
+   "status": "⚠️",
+   "probed": false,
+   "findings": [
+    7
+   ],
+   "notes": [
+    "Note: delegation works, but the delegation log stays empty."
+   ],
+   "links": []
+  },
+  {
+   "id": "inspector",
+   "label": "Inspector",
+   "kind": "guide",
+   "group": "Debugging",
+   "child": false,
+   "docPath": "inspector",
+   "reachable": "sidebar",
+   "status": "N/A",
+   "probed": false,
+   "findings": [],
+   "links": [],
+   "excluded": "Backend section of the docs sidebar: out of scope (QA-RULES §9)"
+  }
+ ]
+}

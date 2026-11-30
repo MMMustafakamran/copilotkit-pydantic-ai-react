@@ -1,0 +1,291 @@
+{
+ "root": "pydantic-ai",
+ "savedAt": "2026-11-30",
+ "pages": {
+  "/pydantic-ai/webmcp": [
+   "/pydantic-ai/frontend-tools"
+  ],
+  "/pydantic-ai/quickstart": [
+   "/pydantic-ai/frontend-tools",
+   "/pydantic-ai/generative-ui/tool-rendering",
+   "/pydantic-ai/human-in-the-loop",
+   "/pydantic-ai/inspector",
+   "/pydantic-ai/intelligence/quickstart",
+   "/pydantic-ai/shared-state"
+  ],
+  "/pydantic-ai/multi-agent/subagents": [
+   "/pydantic-ai/shared-state",
+   "/pydantic-ai/shared-state/streaming"
+  ],
+  "/pydantic-ai/community-frameworks": [],
+  "/pydantic-ai/prebuilt-components/sidebar": [
+   "/pydantic-ai/custom-look-and-feel/slots",
+   "/pydantic-ai/migrate/v2",
+   "/pydantic-ai/prebuilt-components/chat",
+   "/pydantic-ai/prebuilt-components/chat-controls",
+   "/pydantic-ai/prebuilt-components/copilot-threads-drawer",
+   "/pydantic-ai/prebuilt-components/popup"
+  ],
+  "/pydantic-ai/frontend-tools": [
+   "/pydantic-ai/generative-ui",
+   "/pydantic-ai/human-in-the-loop",
+   "/pydantic-ai/inspector"
+  ],
+  "/pydantic-ai/telemetry": [],
+  "/pydantic-ai/build-with-agents": [],
+  "/pydantic-ai/prebuilt-components/popup": [
+   "/pydantic-ai/custom-look-and-feel/slots",
+   "/pydantic-ai/migrate/v2",
+   "/pydantic-ai/prebuilt-components/chat",
+   "/pydantic-ai/prebuilt-components/chat-controls",
+   "/pydantic-ai/prebuilt-components/sidebar"
+  ],
+  "/pydantic-ai/prebuilt-components/chat-controls": [
+   "/pydantic-ai/intelligence/capture-interactions"
+  ],
+  "/pydantic-ai/generative-ui/reasoning": [
+   "/pydantic-ai/custom-look-and-feel/reasoning-messages"
+  ],
+  "/pydantic-ai/multimodal-attachments": [],
+  "/pydantic-ai/prebuilt-components/chat": [
+   "/pydantic-ai/custom-look-and-feel/css",
+   "/pydantic-ai/custom-look-and-feel/headless-ui",
+   "/pydantic-ai/custom-look-and-feel/slots",
+   "/pydantic-ai/headless-threads",
+   "/pydantic-ai/migrate/v2",
+   "/pydantic-ai/prebuilt-components/copilot-threads-drawer",
+   "/pydantic-ai/prebuilt-components/popup",
+   "/pydantic-ai/prebuilt-components/sidebar"
+  ],
+  "/pydantic-ai/voice": [
+   "/pydantic-ai/multimodal-attachments"
+  ],
+  "/pydantic-ai/custom-look-and-feel/slots": [
+   "/pydantic-ai/custom-look-and-feel/markdown",
+   "/pydantic-ai/generative-ui/tool-rendering"
+  ],
+  "/pydantic-ai/custom-look-and-feel/reasoning-messages": [],
+  "/pydantic-ai/custom-look-and-feel/headless-ui": [
+   "/pydantic-ai/custom-look-and-feel/slots",
+   "/pydantic-ai/programmatic-control"
+  ],
+  "/pydantic-ai/custom-look-and-feel/css": [
+   "/pydantic-ai/custom-look-and-feel/headless-ui",
+   "/pydantic-ai/custom-look-and-feel/slots"
+  ],
+  "/pydantic-ai/custom-look-and-feel/markdown": [
+   "/pydantic-ai/custom-look-and-feel/slots",
+   "/pydantic-ai/generative-ui/tool-rendering"
+  ],
+  "/pydantic-ai/prebuilt-components/copilot-threads-drawer": [
+   "/pydantic-ai/AG-UI-Streams",
+   "/pydantic-ai/headless-threads",
+   "/pydantic-ai/prebuilt-components/chat",
+   "/pydantic-ai/threads-lifecycle"
+  ],
+  "/pydantic-ai/headless-threads": [
+   "/pydantic-ai/intelligence/quickstart",
+   "/pydantic-ai/intelligence/self-hosting",
+   "/pydantic-ai/intelligence/threads-explained",
+   "/pydantic-ai/prebuilt-components/copilot-threads-drawer",
+   "/pydantic-ai/threads-import",
+   "/pydantic-ai/threads-lifecycle"
+  ],
+  "/pydantic-ai/generative-ui/tool-based": [
+   "/pydantic-ai/custom-look-and-feel/headless-ui",
+   "/pydantic-ai/generative-ui/tool-rendering",
+   "/pydantic-ai/human-in-the-loop"
+  ],
+  "/pydantic-ai/multi-agent-flows": [],
+  "/pydantic-ai/generative-ui/components": [
+   "/pydantic-ai/generative-ui/components/catalogs",
+   "/pydantic-ai/generative-ui/components/from-a2ui",
+   "/pydantic-ai/generative-ui/components/markdown-mode",
+   "/pydantic-ai/generative-ui/components/standard-catalog",
+   "/pydantic-ai/generative-ui/components/state-and-actions",
+   "/pydantic-ai/generative-ui/components/surfaces",
+   "/pydantic-ai/generative-ui/components/theming",
+   "/pydantic-ai/generative-ui/components/transports",
+   "/pydantic-ai/inspector"
+  ],
+  "/pydantic-ai/generative-ui/hashbrown": [
+   "/pydantic-ai/generative-ui/json-render"
+  ],
+  "/pydantic-ai/generative-ui/mcp-apps": [
+   "/pydantic-ai/intelligence/quickstart"
+  ],
+  "/pydantic-ai/generative-ui/tool-rendering": [],
+  "/pydantic-ai/generative-ui/components/standard-catalog": [
+   "/pydantic-ai/generative-ui/components/catalogs",
+   "/pydantic-ai/generative-ui/components/standard-catalog/audio-player",
+   "/pydantic-ai/generative-ui/components/standard-catalog/badge",
+   "/pydantic-ai/generative-ui/components/standard-catalog/blockquote",
+   "/pydantic-ai/generative-ui/components/standard-catalog/bold",
+   "/pydantic-ai/generative-ui/components/standard-catalog/box",
+   "/pydantic-ai/generative-ui/components/standard-catalog/button",
+   "/pydantic-ai/generative-ui/components/standard-catalog/caption",
+   "/pydantic-ai/generative-ui/components/standard-catalog/card",
+   "/pydantic-ai/generative-ui/components/standard-catalog/carousel",
+   "/pydantic-ai/generative-ui/components/standard-catalog/chart",
+   "/pydantic-ai/generative-ui/components/standard-catalog/check-box",
+   "/pydantic-ai/generative-ui/components/standard-catalog/choice-picker",
+   "/pydantic-ai/generative-ui/components/standard-catalog/citation",
+   "/pydantic-ai/generative-ui/components/standard-catalog/code",
+   "/pydantic-ai/generative-ui/components/standard-catalog/column",
+   "/pydantic-ai/generative-ui/components/standard-catalog/date-time-input",
+   "/pydantic-ai/generative-ui/components/standard-catalog/divider",
+   "/pydantic-ai/generative-ui/components/standard-catalog/entity-card",
+   "/pydantic-ai/generative-ui/components/standard-catalog/favicon",
+   "/pydantic-ai/generative-ui/components/standard-catalog/flashcard-flip",
+   "/pydantic-ai/generative-ui/components/standard-catalog/flow",
+   "/pydantic-ai/generative-ui/components/standard-catalog/follow-up",
+   "/pydantic-ai/generative-ui/components/standard-catalog/form",
+   "/pydantic-ai/generative-ui/components/standard-catalog/grid",
+   "/pydantic-ai/generative-ui/components/standard-catalog/html-view",
+   "/pydantic-ai/generative-ui/components/standard-catalog/icon",
+   "/pydantic-ai/generative-ui/components/standard-catalog/image",
+   "/pydantic-ai/generative-ui/components/standard-catalog/image-grid",
+   "/pydantic-ai/generative-ui/components/standard-catalog/italic",
+   "/pydantic-ai/generative-ui/components/standard-catalog/label",
+   "/pydantic-ai/generative-ui/components/standard-catalog/link",
+   "/pydantic-ai/generative-ui/components/standard-catalog/link-card",
+   "/pydantic-ai/generative-ui/components/standard-catalog/list",
+   "/pydantic-ai/generative-ui/components/standard-catalog/map",
+   "/pydantic-ai/generative-ui/components/standard-catalog/markdown",
+   "/pydantic-ai/generative-ui/components/standard-catalog/math",
+   "/pydantic-ai/generative-ui/components/standard-catalog/modal",
+   "/pydantic-ai/generative-ui/components/standard-catalog/popover",
+   "/pydantic-ai/generative-ui/components/standard-catalog/pressable",
+   "/pydantic-ai/generative-ui/components/standard-catalog/pulse-indicator",
+   "/pydantic-ai/generative-ui/components/standard-catalog/radio",
+   "/pydantic-ai/generative-ui/components/standard-catalog/radio-group",
+   "/pydantic-ai/generative-ui/components/standard-catalog/row",
+   "/pydantic-ai/generative-ui/components/standard-catalog/segmented-control",
+   "/pydantic-ai/generative-ui/components/standard-catalog/select",
+   "/pydantic-ai/generative-ui/components/standard-catalog/shimmer-text",
+   "/pydantic-ai/generative-ui/components/standard-catalog/slider",
+   "/pydantic-ai/generative-ui/components/standard-catalog/spacer",
+   "/pydantic-ai/generative-ui/components/standard-catalog/strikethrough",
+   "/pydantic-ai/generative-ui/components/standard-catalog/svg",
+   "/pydantic-ai/generative-ui/components/standard-catalog/table",
+   "/pydantic-ai/generative-ui/components/standard-catalog/tabs",
+   "/pydantic-ai/generative-ui/components/standard-catalog/text",
+   "/pydantic-ai/generative-ui/components/standard-catalog/text-area",
+   "/pydantic-ai/generative-ui/components/standard-catalog/text-field",
+   "/pydantic-ai/generative-ui/components/standard-catalog/title",
+   "/pydantic-ai/generative-ui/components/standard-catalog/tooltip",
+   "/pydantic-ai/generative-ui/components/standard-catalog/underline",
+   "/pydantic-ai/generative-ui/components/standard-catalog/video",
+   "/pydantic-ai/generative-ui/components/theming"
+  ],
+  "/pydantic-ai/generative-ui/open-generative-ui": [
+   "/pydantic-ai/frontend-tools"
+  ],
+  "/pydantic-ai/generative-ui/a2ui": [
+   "/pydantic-ai/generative-ui/a2ui/dynamic-schema",
+   "/pydantic-ai/generative-ui/a2ui/fixed-schema",
+   "/pydantic-ai/generative-ui/a2ui/styling",
+   "/pydantic-ai/generative-ui/components"
+  ],
+  "/pydantic-ai/generative-ui/json-render": [
+   "/pydantic-ai/generative-ui/hashbrown"
+  ],
+  "/pydantic-ai/generative-ui/components/state-and-actions": [
+   "/pydantic-ai/generative-ui/components/catalogs"
+  ],
+  "/pydantic-ai/generative-ui/components/theming": [],
+  "/pydantic-ai/generative-ui/components/surfaces": [
+   "/pydantic-ai/generative-ui/components",
+   "/pydantic-ai/generative-ui/components/catalogs"
+  ],
+  "/pydantic-ai/generative-ui/components/catalogs": [
+   "/pydantic-ai/generative-ui/components",
+   "/pydantic-ai/generative-ui/components/standard-catalog",
+   "/pydantic-ai/generative-ui/components/state-and-actions"
+  ],
+  "/pydantic-ai/generative-ui/components/markdown-mode": [
+   "/pydantic-ai/generative-ui/components/state-and-actions",
+   "/pydantic-ai/generative-ui/components/surfaces",
+   "/pydantic-ai/generative-ui/components/transports"
+  ],
+  "/pydantic-ai/generative-ui/components/from-a2ui": [
+   "/pydantic-ai/generative-ui/components/catalogs",
+   "/pydantic-ai/generative-ui/components/markdown-mode",
+   "/pydantic-ai/generative-ui/components/standard-catalog",
+   "/pydantic-ai/generative-ui/components/state-and-actions",
+   "/pydantic-ai/generative-ui/components/surfaces"
+  ],
+  "/pydantic-ai/shared-state": [
+   "/pydantic-ai/inspector",
+   "/pydantic-ai/programmatic-control",
+   "/pydantic-ai/shared-state/agent-readonly",
+   "/pydantic-ai/shared-state/rendering-in-app",
+   "/pydantic-ai/shared-state/streaming"
+  ],
+  "/pydantic-ai/shared-state/rendering-in-app": [
+   "/pydantic-ai/shared-state",
+   "/pydantic-ai/shared-state/agent-readonly",
+   "/pydantic-ai/shared-state/streaming"
+  ],
+  "/pydantic-ai/generative-ui/a2ui/fixed-schema": [
+   "/pydantic-ai/generative-ui/a2ui/advanced",
+   "/pydantic-ai/generative-ui/a2ui/dynamic-schema"
+  ],
+  "/pydantic-ai/generative-ui/a2ui/dynamic-schema": [
+   "/pydantic-ai/generative-ui/a2ui/fixed-schema"
+  ],
+  "/pydantic-ai/shared-state/agent-readonly": [
+   "/pydantic-ai/inspector",
+   "/pydantic-ai/shared-state",
+   "/pydantic-ai/shared-state/streaming"
+  ],
+  "/pydantic-ai/generative-ui/components/transports": [
+   "/pydantic-ai/generative-ui/components/markdown-mode",
+   "/pydantic-ai/generative-ui/components/standard-catalog"
+  ],
+  "/pydantic-ai/human-in-the-loop": [
+   "/pydantic-ai/human-in-the-loop/headless",
+   "/pydantic-ai/human-in-the-loop/useInterrupt",
+   "/pydantic-ai/inspector"
+  ],
+  "/pydantic-ai/human-in-the-loop/useInterrupt": [
+   "/pydantic-ai/human-in-the-loop"
+  ],
+  "/pydantic-ai/programmatic-control": [
+   "/pydantic-ai/headless",
+   "/pydantic-ai/human-in-the-loop"
+  ],
+  "/pydantic-ai/vs-code-extension": [
+   "/pydantic-ai/troubleshooting/event-inspector",
+   "/pydantic-ai/troubleshooting/hook-explorer"
+  ],
+  "/pydantic-ai/inspector": [
+   "/pydantic-ai/AG-UI-Streams",
+   "/pydantic-ai/agent-config",
+   "/pydantic-ai/agentic-protocols/ag-ui",
+   "/pydantic-ai/backend/copilot-runtime",
+   "/pydantic-ai/backend/runtime-endpoints",
+   "/pydantic-ai/frontend-tools",
+   "/pydantic-ai/generative-ui/components",
+   "/pydantic-ai/headless-threads",
+   "/pydantic-ai/intelligence/overview",
+   "/pydantic-ai/intelligence/quickstart",
+   "/pydantic-ai/learning",
+   "/pydantic-ai/quickstart",
+   "/pydantic-ai/shared-state",
+   "/pydantic-ai/shared-state/agent-readonly",
+   "/pydantic-ai/troubleshooting/debug-mode",
+   "/pydantic-ai/troubleshooting/error-debugging",
+   "/pydantic-ai/vs-code-extension"
+  ],
+  "/pydantic-ai/human-in-the-loop/headless": [
+   "/pydantic-ai/human-in-the-loop",
+   "/pydantic-ai/human-in-the-loop/useInterrupt"
+  ],
+  "/pydantic-ai/human-in-the-loop/governed-actions": [
+   "/pydantic-ai/frontend-tools",
+   "/pydantic-ai/human-in-the-loop",
+   "/pydantic-ai/human-in-the-loop/useInterrupt"
+  ]
+ }
+}
