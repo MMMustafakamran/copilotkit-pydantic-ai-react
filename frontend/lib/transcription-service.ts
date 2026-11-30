@@ -1,4 +1,4 @@
-// Doc: https://docs.copilotkit.ai/langgraph-python/voice (Custom transcription backends), verbatim.
+// Doc: https://docs.copilotkit.ai/pydantic-ai/voice (Custom transcription backends), verbatim.
 // src/lib/transcription-service.ts
 import { TranscriptionServiceOpenAI } from "@copilotkit/voice";
 import { OpenAI } from "openai";

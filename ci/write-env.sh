@@ -9,3 +9,6 @@ printf 'OPENAI_API_KEY=%s\n' "$OPENAI_API_KEY" > backend/.env
 printf 'CPK_INTELLIGENCE_API_KEY=%s\n' "${CPK_INTELLIGENCE_API_KEY:-}" > frontend/.env.local
 # CHANGED: Voice page transcription key (doc: OPENAI_TRANSCRIPTION_API_KEY), same OpenAI key.
 printf 'OPENAI_TRANSCRIPTION_API_KEY=%s\n' "$OPENAI_API_KEY" >> frontend/.env.local
+# CHANGED: the doc's own override for MCP Apps: its default "https://mcp.excalidraw.com" 308-redirects;
+# the page's other snippet uses the /mcp URL (FINDINGS #18, minor).
+printf 'MCP_SERVER_URL=https://mcp.excalidraw.com/mcp\n' >> frontend/.env.local

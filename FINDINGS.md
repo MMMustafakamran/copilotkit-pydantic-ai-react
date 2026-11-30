@@ -10,13 +10,13 @@ Stack: `@copilotkit/react-core` 1.90.0, `@copilotkit/runtime` 1.90.0, `@copilotk
 
 **#1** The whole Components section (Components and surfaces, Surfaces, Catalogs, Standard catalog, State and actions, Theming, Transports, Markdown mode, Adopt from A2UI) gives no Pydantic AI agent.
 - **Doc:** step 2 builds a TypeScript `BuiltInAgent`, then "Already have CopilotKit running? Do step 3 only. ... Your agent must pass the run's tools and context to its model, as in step 2. For a LangGraph Python agent, add `CopilotKitMiddleware`."
-- **Result:** nothing says how a Pydantic AI agent passes the run's context (the catalog guide) to its model; with the quickstart's `AGUIAdapter` agent the UI does not render. The sub-pages build on this setup and also reference pieces they never define (e.g. Surfaces: the catalog, `Product`, `ProductRow`; Catalogs: `cartUI`, `Hero`, `Panel`; Markdown mode: `MY_PROMPT`).
+- **Result (expected, not probed yet):** nothing says how a Pydantic AI agent passes the run's context (the catalog guide) to its model, so with the quickstart's `AGUIAdapter` agent the UI is not expected to render. Step 3's provider also names no agent (`<CopilotChat />` resolves to `default`), which the quickstart never registers. The sub-pages build on this setup and also reference pieces they never define (e.g. Surfaces: the catalog, `Product`, `ProductRow`; Catalogs: `cartUI`, `Hero`, `Panel`; Markdown mode: `MY_PROMPT`).
 
 ### [A2UI](https://docs.copilotkit.ai/pydantic-ai/generative-ui/a2ui) / [Dynamic Schema A2UI](https://docs.copilotkit.ai/pydantic-ai/generative-ui/a2ui/dynamic-schema)
 
 **#2** The dynamic-schema surface does not render for Pydantic AI.
 - **Doc:** the "A2UI agent tool" step gives only LangGraph code (`from ag_ui_langgraph import get_a2ui_tools`); the Code tab's Pydantic agent imports `from _shared.a2ui_sales import (SALES_ANALYST_PROMPT, SALES_CATALOG_ID, with_app_context)` and `from tools import build_a2ui_operations_from_tool_call`, which no page shows, and never says how `app_context` gets filled.
-- **Result:** the generated surfaces fail A2UI validation: components arrive without required props (`title`, `label`, `value`, `text`, ...), so the UI never renders.
+- **Result (expected, not probed yet):** the generated surfaces are expected to fail A2UI validation (components without their required props), so the UI does not render.
 
 ### [Render agent state in your app](https://docs.copilotkit.ai/pydantic-ai/shared-state/rendering-in-app)
 
@@ -44,7 +44,7 @@ Stack: `@copilotkit/react-core` 1.90.0, `@copilotkit/runtime` 1.90.0, `@copilotk
 
 **#7** Delegation works, but the delegation log stays empty.
 - **Doc:** "`delegations` is rendered as a live log in the UI."
-- **Result:** the delegation tools change `ctx.deps.state` and return a string; no state event reaches the frontend, so the log the page promises never fills.
+- **Result (expected, not probed yet):** the delegation tools change `ctx.deps.state` and return a string; no state event is sent to the frontend, so the log the page promises is expected to stay empty.
 
 ## Minor notes
 
@@ -57,4 +57,5 @@ Stack: `@copilotkit/react-core` 1.90.0, `@copilotkit/runtime` 1.90.0, `@copilotk
 - **#14** Pausing the Agent for Input: the page imports five files it never shows (`suggestions.ts`, the card / button / badge components, `_shared/interrupt-fallback-slots`).
 - **#15** Programmatic Control: the "Resolving a frontend tool call from a button" snippet is missing from the page (`snippet skipped: region 'headless-promise-primitives' missing`).
 - **#17** Dead link: Shared State, Render agent state, Agent Read-Only Context and Sub-agents link to `/pydantic-ai/shared-state/streaming`, which is a 404.
+- **#18** MCP Apps: the runtime's default `https://mcp.excalidraw.com` answers 308; the page's other snippet uses `https://mcp.excalidraw.com/mcp` (set through the doc's `MCP_SERVER_URL`).
 - **#16** Next.js dev "N Issues" badge from `CopilotKitProvider`'s `Date.now()` on every page (badge hidden with `devIndicators: false`).
